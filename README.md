@@ -173,7 +173,7 @@ Both mandatory IBM AI/ML labs were run on our LinuxONE z17 VM on Oct 17, 2026. N
 | Shriya | Platform, live stream, crypto, model |
 | Vaishnavi | Data, name model, decision engine |
 | Swarna | Extension and integration |
-| Shadow | Stage 3 domain verifier |
+| Junaid | Stage 3 domain verifier |
 | Bhargav | Dashboard and UI |
 | Jahir | Backend API and integration |
 
